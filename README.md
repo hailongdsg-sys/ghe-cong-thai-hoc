@@ -36,15 +36,14 @@ Nếu không cấu hình SMTP, form vẫn hoạt động bình thường và log
 
 | Nội dung | File |
 |---|---|
-| Danh sách sản phẩm, giá, thông số | [src/lib/products.ts](src/lib/products.ts) |
+| Danh sách sản phẩm (58 sản phẩm thật), giá, thông số | [src/lib/products.ts](src/lib/products.ts) — đã lấy từ dsggroup.com.vn, ảnh thật trong `public/products/` |
 | Văn bản giao diện (nav, footer, trang chủ, v.v.) | [messages/vi.json](messages/vi.json), [messages/en.json](messages/en.json) |
 | Bài viết blog/kiến thức | [content/blog/vi](content/blog/vi), [content/blog/en](content/blog/en) — thêm file `.mdx` mới với frontmatter `title`, `description`, `date`, `minRead` |
-| Màu sắc, font thương hiệu | CSS variables trong [src/app/globals.css](src/app/globals.css) |
+| Màu sắc, font thương hiệu | CSS variables trong [src/app/globals.css](src/app/globals.css) — vẫn là bảng màu tạm, chưa theo brand guideline chính thức |
 | Logo | Hiện đang dùng icon SVG nội tuyến trong [Header.tsx](src/components/layout/Header.tsx), [icon.tsx](src/app/icon.tsx), [apple-icon.tsx](src/app/apple-icon.tsx) — thay bằng logo thật khi có |
-| Ảnh sản phẩm | Hiện dùng minh họa SVG placeholder ([ChairIllustration.tsx](src/components/illustrations/ChairIllustration.tsx)) — thay bằng ảnh chụp thật khi có, cập nhật `illustration` field trong products.ts thành đường dẫn ảnh |
-| Thông tin liên hệ (địa chỉ, hotline, email, giờ mở cửa) | Namespace `Footer` trong messages/*.json |
+| Thông tin liên hệ (địa chỉ, hotline, email) | Namespace `Footer`/`Contact.showrooms` trong messages/*.json — đã cập nhật thông tin thật của DSGGROUP (3 showroom HCM/Bình Dương/Hà Nội) |
 
-> **Lưu ý quan trọng**: Toàn bộ ảnh sản phẩm, testimonial khách hàng, và địa chỉ showroom hiện tại là **nội dung mẫu (placeholder)** chờ khách hàng cung cấp tài sản thật trước khi ra mắt chính thức.
+> **Lưu ý**: Sản phẩm, giá, thông số kỹ thuật, ảnh, địa chỉ showroom và thông tin liên hệ đã là **nội dung thật** lấy từ dsggroup.com.vn. Vẫn còn placeholder: testimonial khách hàng (mẫu minh họa), giờ mở cửa showroom (giả định), và bảng màu thương hiệu (tạm thời, chờ brand guideline chính thức nếu có).
 
 ## Kiểm thử trước khi bàn giao
 
