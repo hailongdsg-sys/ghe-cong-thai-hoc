@@ -19,12 +19,7 @@ export async function generateMetadata({
   };
 }
 
-const validCategories: ProductCategory[] = [
-  "office",
-  "executive",
-  "gaming",
-  "student",
-];
+const validCategories: ProductCategory[] = ["ergonomic", "swivel", "executive"];
 
 export default async function ProductsPage({
   params,

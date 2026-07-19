@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getLocale, getTranslations, setRequestLocale } from "next-intl/server";
 import { CheckCircle } from "@phosphor-icons/react/dist/ssr";
 import { Container } from "@/components/ui/Container";
 import { Link } from "@/i18n/navigation";
-import { ChairIllustration } from "@/components/illustrations/ChairIllustration";
 import { ProductCard, categoryLabelKey } from "@/components/products/ProductCard";
 import { buttonStyles } from "@/lib/button-styles";
 import {
@@ -84,8 +84,15 @@ export default async function ProductDetailPage({
         </nav>
 
         <div className="mt-8 grid grid-cols-1 gap-12 lg:grid-cols-2">
-          <div className="rounded-3xl bg-surface-alt p-10">
-            <ChairIllustration variant={product.illustration} className="w-full" />
+          <div className="relative aspect-square overflow-hidden rounded-3xl bg-surface-alt">
+            <Image
+              src={product.image}
+              alt={product.name[lang]}
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              priority
+              className="object-cover"
+            />
           </div>
 
           <div>
@@ -95,8 +102,7 @@ export default async function ProductDetailPage({
             <h1 className="mt-4 font-display text-3xl text-primary sm:text-4xl">
               {product.name[lang]}
             </h1>
-            <p className="mt-2 text-lg text-muted">{product.tagline[lang]}</p>
-            <p className="mt-6 leading-relaxed text-primary-soft">
+            <p className="mt-4 leading-relaxed text-primary-soft">
               {product.description[lang]}
             </p>
 

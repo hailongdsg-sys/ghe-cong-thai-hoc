@@ -5,10 +5,9 @@ import type { ProductCategory } from "@/lib/products";
 
 const filters: { value: ProductCategory | "all"; labelKey: string }[] = [
   { value: "all", labelKey: "filterAll" },
-  { value: "office", labelKey: "filterOffice" },
+  { value: "ergonomic", labelKey: "filterErgonomic" },
+  { value: "swivel", labelKey: "filterSwivel" },
   { value: "executive", labelKey: "filterExecutive" },
-  { value: "gaming", labelKey: "filterGaming" },
-  { value: "student", labelKey: "filterStudent" },
 ];
 
 export async function ProductFilters({

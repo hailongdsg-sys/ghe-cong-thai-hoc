@@ -15,10 +15,10 @@
     "warrantyPolicy": "Chính sách bảo hành",
     "shippingPolicy": "Chính sách vận chuyển",
     "contactTitle": "Thông tin liên hệ",
-    "address": "12 Đường Đồng Văn Cống, Phường Cát Lái, TP. Thủ Đức, TP. Hồ Chí Minh",
-    "hotline": "1900 6868",
-    "email": "hello@noithatdongsaigon.vn",
-    "hours": "8:00 – 18:00, Thứ Hai – Thứ Bảy",
+    "address": "389-391 Điện Biên Phủ, P. Thạnh Mỹ Tây, TP. Hồ Chí Minh",
+    "hotline": "028 3511 7771",
+    "email": "dsgnoithat@gmail.com",
+    "hours": "8:00 – 17:30, Thứ Hai – Thứ Bảy",
     "newsletterTitle": "Nhận tin ưu đãi",
     "newsletterPlaceholder": "Email của bạn",
     "newsletterButton": "Đăng ký",
@@ -101,12 +101,11 @@
   "Products": {
     "pageEyebrow": "Bộ sưu tập sản phẩm",
     "pageTitle": "Ghế công thái học Đông Sài Gòn",
-    "pageSubtitle": "Lựa chọn dòng ghế phù hợp với không gian văn phòng, phòng gaming hay góc học tập của bạn.",
+    "pageSubtitle": "Hơn 50 mẫu ghế công thái học, ghế xoay hiện đại và ghế giám đốc phù hợp mọi không gian làm việc.",
     "filterAll": "Tất cả",
-    "filterOffice": "Văn phòng",
-    "filterExecutive": "Cao cấp",
-    "filterGaming": "Gaming",
-    "filterStudent": "Học sinh",
+    "filterErgonomic": "Công thái học",
+    "filterSwivel": "Ghế xoay hiện đại",
+    "filterExecutive": "Ghế giám đốc",
     "priceFrom": "Giá từ",
     "ctaQuote": "Nhận báo giá",
     "viewDetails": "Xem chi tiết",
@@ -185,7 +184,21 @@
     "formInvalidEmail": "Email không hợp lệ",
     "formTooShort": "Vui lòng nhập ít nhất {min} ký tự",
     "infoTitle": "Thông tin showroom",
-    "mapTitle": "Bản đồ showroom"
+    "mapTitle": "Bản đồ showroom",
+    "showrooms": [
+      {
+        "name": "Showroom TP.HCM (Trụ sở chính)",
+        "address": "389-391 Điện Biên Phủ, P. Thạnh Mỹ Tây, TP. Hồ Chí Minh"
+      },
+      {
+        "name": "Showroom Bình Dương",
+        "address": "19 Vĩnh Phú 30, Phường Lái Thiêu, TP. Hồ Chí Minh"
+      },
+      {
+        "name": "Showroom Hà Nội",
+        "address": "104-106 Phố Tân Mai, Quận Hoàng Mai, Hà Nội"
+      }
+    ]
   },
   "Policies": {
     "warranty": {

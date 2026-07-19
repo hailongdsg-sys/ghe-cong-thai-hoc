@@ -15,10 +15,10 @@
     "warrantyPolicy": "Warranty Policy",
     "shippingPolicy": "Shipping Policy",
     "contactTitle": "Contact Information",
-    "address": "12 Dong Van Cong Street, Cat Lai Ward, Thu Duc City, Ho Chi Minh City",
-    "hotline": "1900 6868",
-    "email": "hello@noithatdongsaigon.vn",
-    "hours": "8:00 AM – 6:00 PM, Monday – Saturday",
+    "address": "389-391 Dien Bien Phu, Thanh My Tay Ward, Ho Chi Minh City",
+    "hotline": "028 3511 7771",
+    "email": "dsgnoithat@gmail.com",
+    "hours": "8:00 AM – 5:30 PM, Monday – Saturday",
     "newsletterTitle": "Get Special Offers",
     "newsletterPlaceholder": "Your email",
     "newsletterButton": "Subscribe",
@@ -101,12 +101,11 @@
   "Products": {
     "pageEyebrow": "Product Collection",
     "pageTitle": "Dong Sai Gon Ergonomic Chairs",
-    "pageSubtitle": "Find the right chair for your office, gaming setup, or study corner.",
+    "pageSubtitle": "Over 50 ergonomic, modern swivel, and executive chairs for every workspace.",
     "filterAll": "All",
-    "filterOffice": "Office",
-    "filterExecutive": "Premium",
-    "filterGaming": "Gaming",
-    "filterStudent": "Student",
+    "filterErgonomic": "Ergonomic",
+    "filterSwivel": "Modern Swivel",
+    "filterExecutive": "Executive",
     "priceFrom": "From",
     "ctaQuote": "Get a Quote",
     "viewDetails": "View Details",
@@ -185,7 +184,21 @@
     "formInvalidEmail": "Invalid email address",
     "formTooShort": "Please enter at least {min} characters",
     "infoTitle": "Showroom Information",
-    "mapTitle": "Showroom Map"
+    "mapTitle": "Showroom Map",
+    "showrooms": [
+      {
+        "name": "Ho Chi Minh City Showroom (Headquarters)",
+        "address": "389-391 Dien Bien Phu, Thanh My Tay Ward, Ho Chi Minh City"
+      },
+      {
+        "name": "Binh Duong Showroom",
+        "address": "19 Vinh Phu 30, Lai Thieu Ward, Ho Chi Minh City"
+      },
+      {
+        "name": "Ha Noi Showroom",
+        "address": "104-106 Tan Mai Street, Hoang Mai District, Ha Noi"
+      }
+    ]
   },
   "Policies": {
     "warranty": {

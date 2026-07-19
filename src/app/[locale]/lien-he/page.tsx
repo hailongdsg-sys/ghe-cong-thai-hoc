@@ -34,6 +34,7 @@ export default async function ContactPage({
 
   const t = await getTranslations("Contact");
   const tFooter = await getTranslations("Footer");
+  const showrooms = t.raw("showrooms") as { name: string; address: string }[];
 
   return (
     <Container className="py-16 sm:py-24">
@@ -51,10 +52,6 @@ export default async function ContactPage({
               {t("infoTitle")}
             </h2>
             <ul className="mt-5 space-y-4 text-sm">
-              <li className="flex gap-3">
-                <MapPin size={20} className="mt-0.5 shrink-0 text-accent" />
-                <span className="text-primary-soft">{tFooter("address")}</span>
-              </li>
               <li className="flex gap-3">
                 <Phone size={20} className="mt-0.5 shrink-0 text-accent" />
                 <a
@@ -80,56 +77,32 @@ export default async function ContactPage({
             </ul>
           </div>
 
-          <div
-            role="img"
-            aria-label={t("mapTitle")}
-            className="relative mt-6 flex aspect-[4/3] items-center justify-center overflow-hidden rounded-2xl border border-border bg-surface-alt"
-          >
-            <svg
-              viewBox="0 0 400 300"
-              className="absolute inset-0 h-full w-full opacity-40"
-              aria-hidden="true"
-            >
-              {Array.from({ length: 9 }).map((_, i) => (
-                <line
-                  key={`v${i}`}
-                  x1={i * 50}
-                  y1={0}
-                  x2={i * 50}
-                  y2={300}
-                  className="stroke-border-strong"
-                  strokeWidth={1}
-                />
+          <div className="mt-6 rounded-2xl border border-border bg-surface-raised p-6">
+            <h2 className="font-display text-lg text-primary">
+              {t("mapTitle")}
+            </h2>
+            <ul className="mt-5 space-y-5">
+              {showrooms.map((showroom) => (
+                <li key={showroom.name} className="flex gap-3 text-sm">
+                  <span className="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent">
+                    <MapPin size={18} weight="fill" />
+                  </span>
+                  <div>
+                    <p className="font-medium text-primary">{showroom.name}</p>
+                    <p className="mt-0.5 text-primary-soft">{showroom.address}</p>
+                    <a
+                      href={`https://www.google.com/maps/search/${encodeURIComponent(showroom.address)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
+                    >
+                      <NavigationArrow size={12} weight="fill" />
+                      Google Maps
+                    </a>
+                  </div>
+                </li>
               ))}
-              {Array.from({ length: 7 }).map((_, i) => (
-                <line
-                  key={`h${i}`}
-                  x1={0}
-                  y1={i * 50}
-                  x2={400}
-                  y2={i * 50}
-                  className="stroke-border-strong"
-                  strokeWidth={1}
-                />
-              ))}
-            </svg>
-            <div className="relative flex flex-col items-center gap-2 text-center">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-surface shadow-lg">
-                <MapPin size={22} weight="fill" />
-              </span>
-              <p className="max-w-[220px] text-sm font-medium text-primary">
-                {tFooter("address")}
-              </p>
-              <a
-                href="https://www.google.com/maps"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-1 flex items-center gap-1 text-xs font-semibold text-accent hover:underline"
-              >
-                <NavigationArrow size={14} weight="fill" />
-                Google Maps
-              </a>
-            </div>
+            </ul>
           </div>
         </div>
 
