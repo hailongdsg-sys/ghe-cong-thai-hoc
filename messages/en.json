@@ -1,0 +1,240 @@
+{
+  "Nav": {
+    "home": "Home",
+    "products": "Products",
+    "about": "About",
+    "blog": "Insights",
+    "contact": "Contact",
+    "getQuote": "Get a Quote",
+    "hotline": "Hotline"
+  },
+  "Footer": {
+    "description": "Dong Sai Gon specializes in premium ergonomic chairs, supporting your spine health and everyday work performance.",
+    "quickLinksTitle": "Quick Links",
+    "supportTitle": "Customer Support",
+    "warrantyPolicy": "Warranty Policy",
+    "shippingPolicy": "Shipping Policy",
+    "contactTitle": "Contact Information",
+    "address": "12 Dong Van Cong Street, Cat Lai Ward, Thu Duc City, Ho Chi Minh City",
+    "hotline": "1900 6868",
+    "email": "hello@noithatdongsaigon.vn",
+    "hours": "8:00 AM – 6:00 PM, Monday – Saturday",
+    "newsletterTitle": "Get Special Offers",
+    "newsletterPlaceholder": "Your email",
+    "newsletterButton": "Subscribe",
+    "rights": "All rights reserved."
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Premium Ergonomic Chairs",
+      "title": "Sit Right,\nWork Strong",
+      "description": "Dong Sai Gon brings ergonomic chairs engineered to biomedical standards, supporting your spine's natural curve and your performance every working day.",
+      "ctaPrimary": "Get a Free Consultation",
+      "ctaSecondary": "Explore Products",
+      "statExperienceValue": "10+",
+      "statExperienceLabel": "Years of Experience",
+      "statClientsValue": "5,000+",
+      "statClientsLabel": "Corporate Clients",
+      "statWarrantyValue": "5 Years",
+      "statWarrantyLabel": "Official Warranty"
+    },
+    "benefits": {
+      "eyebrow": "Why Choose Ergonomic Chairs",
+      "title": "Invest in Long-Term Work Health",
+      "subtitle": "Every detail of a Dong Sai Gon chair is engineered to relieve spinal pressure and sustain your focus throughout the workday.",
+      "items": [
+        {
+          "icon": "spine",
+          "title": "Biomedical Spine Support",
+          "description": "An S-line backrest follows your spine's natural curve, reducing lumbar pressure during long sitting hours."
+        },
+        {
+          "icon": "heartbeat",
+          "title": "Less Neck & Shoulder Strain",
+          "description": "Multi-directional headrest and armrests adjust to your body shape, minimizing muscle tension."
+        },
+        {
+          "icon": "trend-up",
+          "title": "Higher Work Performance",
+          "description": "Sitting comfortably helps you stay focused and productive across an 8-hour workday."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Built to Last",
+          "description": "A load-bearing steel frame and premium materials, backed by up to 5 years of official warranty."
+        }
+      ]
+    },
+    "featured": {
+      "eyebrow": "Featured Collection",
+      "title": "Our Most Loved Chairs",
+      "subtitle": "Handpicked from Dong Sai Gon's premium ergonomic collection, suited to every workspace.",
+      "viewAll": "View All Products"
+    },
+    "testimonials": {
+      "eyebrow": "What Clients Say",
+      "title": "Trusted by Thousands",
+      "items": [
+        {
+          "quote": "Since equipping our entire office with Dong Sai Gon chairs, employee back pain complaints have dropped noticeably. The consulting team is attentive and professional.",
+          "name": "Minh Tuan",
+          "role": "Operations Director, ABC Co., Ltd."
+        },
+        {
+          "quote": "Build quality exceeds expectations for the price. The chair is cushioned, sturdy, and my back doesn't ache even after a full day of sitting.",
+          "name": "Thu Ha",
+          "role": "Design Lead, Sang Tao Studio"
+        },
+        {
+          "quote": "Delivery and installation were fast and on schedule. The 5-year warranty policy gives me real peace of mind about the investment.",
+          "name": "Quoc Bao",
+          "role": "Business Owner, Bao Long Logistics"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Ready to Upgrade Your Workspace?",
+      "description": "Dong Sai Gon's consulting team will help you choose the chair that best fits your needs and budget.",
+      "button": "Talk to an Advisor"
+    }
+  },
+  "Products": {
+    "pageEyebrow": "Product Collection",
+    "pageTitle": "Dong Sai Gon Ergonomic Chairs",
+    "pageSubtitle": "Find the right chair for your office, gaming setup, or study corner.",
+    "filterAll": "All",
+    "filterOffice": "Office",
+    "filterExecutive": "Premium",
+    "filterGaming": "Gaming",
+    "filterStudent": "Student",
+    "priceFrom": "From",
+    "ctaQuote": "Get a Quote",
+    "viewDetails": "View Details",
+    "emptyState": "No products match the current filter."
+  },
+  "ProductDetail": {
+    "breadcrumb": "Products",
+    "specsTitle": "Technical Specifications",
+    "benefitsTitle": "Ergonomic Benefits",
+    "relatedTitle": "Related Products",
+    "ctaTitle": "Interested in this chair?",
+    "ctaDescription": "Leave your details and a Dong Sai Gon advisor will send you a quote and support within 24 hours.",
+    "ctaButton": "Request a Quote",
+    "priceFrom": "From",
+    "backToProducts": "Back to Products"
+  },
+  "About": {
+    "heroEyebrow": "About Dong Sai Gon",
+    "heroTitle": "Shaping Healthier Sitting Posture for Vietnam",
+    "heroSubtitle": "Over a decade of research and curation, Dong Sai Gon is proud to be Vietnam's trusted name in ergonomic seating.",
+    "storyTitle": "Our Story",
+    "storyParagraph1": "Dong Sai Gon was founded to bring healthier working posture closer to Vietnamese people, as back pain and neck strain from poor sitting habits became increasingly common.",
+    "storyParagraph2": "We work with physiotherapy experts and trusted manufacturing partners to curate every chair line, balancing ergonomics, durability, and modern aesthetics.",
+    "storyParagraph3": "Today, thousands of individuals and businesses trust Dong Sai Gon to equip their workspaces, from startup offices to large corporations.",
+    "valuesTitle": "Core Values",
+    "values": [
+      {
+        "title": "Health Comes First",
+        "description": "Every product is evaluated on how well it supports the spine and overall user health."
+      },
+      {
+        "title": "Dedicated Consulting",
+        "description": "Our advisors work with customers to match the right product to the right need."
+      },
+      {
+        "title": "Commitment to Quality",
+        "description": "Transparent official warranty and attentive after-sales care throughout the product lifecycle."
+      }
+    ],
+    "showroomTitle": "Visit Our Showroom",
+    "showroomBody": "Experience the full product line in person at a Dong Sai Gon showroom before you decide."
+  },
+  "Blog": {
+    "pageEyebrow": "Ergonomics Insights",
+    "pageTitle": "The Healthy Sitting Handbook",
+    "pageSubtitle": "Practical knowledge on ergonomics, posture, and choosing the right chair from the Dong Sai Gon team.",
+    "readMore": "Read More",
+    "minRead": "min read",
+    "backToBlog": "Back to Insights"
+  },
+  "Contact": {
+    "pageEyebrow": "Contact",
+    "pageTitle": "Get in Touch with Dong Sai Gon",
+    "pageSubtitle": "Leave your details for a free consultation, or visit the showroom nearest you.",
+    "formTitle": "Get a Free Consultation & Quote",
+    "formName": "Full Name",
+    "formNamePlaceholder": "Jane Doe",
+    "formPhone": "Phone Number",
+    "formPhonePlaceholder": "090 xxx xxxx",
+    "formEmail": "Email",
+    "formEmailPlaceholder": "you@company.com",
+    "formProduct": "Product of Interest",
+    "formProductPlaceholder": "Choose a product (optional)",
+    "formProductNone": "Not sure yet",
+    "formMessage": "How can we help?",
+    "formMessagePlaceholder": "Tell us about your needs...",
+    "formSubmit": "Send Request",
+    "formSubmitting": "Sending...",
+    "formSuccessTitle": "Sent Successfully!",
+    "formSuccessBody": "Thank you for reaching out. A Dong Sai Gon advisor will respond within 24 hours.",
+    "formErrorTitle": "Something Went Wrong",
+    "formErrorBody": "Please try again, or contact us directly via the hotline below.",
+    "formErrorRetry": "Try Again",
+    "formRequired": "This field is required",
+    "formInvalidPhone": "Invalid phone number",
+    "formInvalidEmail": "Invalid email address",
+    "formTooShort": "Please enter at least {min} characters",
+    "infoTitle": "Showroom Information",
+    "mapTitle": "Showroom Map"
+  },
+  "Policies": {
+    "warranty": {
+      "eyebrow": "Policy",
+      "title": "Warranty Policy",
+      "intro": "Dong Sai Gon guarantees official warranty coverage for every product, ensuring maximum protection for our customers.",
+      "sections": [
+        {
+          "title": "Warranty Period",
+          "body": "The frame and hydraulic mechanism are covered for 60 months. Upholstery, cushioning, and casters are covered for 12 months from the purchase date."
+        },
+        {
+          "title": "Warranty Conditions",
+          "body": "The product must retain its warranty seal, be used according to instructions, and show no signs of damage from external force."
+        },
+        {
+          "title": "Warranty Process",
+          "body": "Contact our hotline or nearest showroom; our technical team will inspect and resolve the issue within 3–5 business days."
+        }
+      ]
+    },
+    "shipping": {
+      "eyebrow": "Policy",
+      "title": "Shipping & Installation Policy",
+      "intro": "Free delivery and on-site installation within city limits for orders of one chair or more.",
+      "sections": [
+        {
+          "title": "Delivery Area",
+          "body": "Nationwide delivery. Ho Chi Minh City and Hanoi receive orders within 1–2 days; other provinces within 3–5 business days."
+        },
+        {
+          "title": "On-Site Installation",
+          "body": "Our technical team installs the chair and provides usage guidance for free, right at your delivery address."
+        },
+        {
+          "title": "Returns",
+          "body": "Returns are accepted within 7 days if the product has a manufacturing defect."
+        }
+      ]
+    }
+  },
+  "Common": {
+    "readMore": "Read More",
+    "viewDetails": "View Details",
+    "getQuote": "Get a Quote",
+    "backToHome": "Back to Home",
+    "skipToContent": "Skip to main content",
+    "notFoundTitle": "Page Not Found",
+    "notFoundBody": "The page you're looking for doesn't exist or has been moved.",
+    "notFoundCta": "Back to Home"
+  }
+}

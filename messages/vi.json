@@ -1,0 +1,240 @@
+{
+  "Nav": {
+    "home": "Trang chủ",
+    "products": "Sản phẩm",
+    "about": "Về chúng tôi",
+    "blog": "Kiến thức",
+    "contact": "Liên hệ",
+    "getQuote": "Nhận báo giá",
+    "hotline": "Hotline"
+  },
+  "Footer": {
+    "description": "Đông Sài Gòn chuyên tư vấn và cung cấp ghế công thái học cao cấp, đồng hành cùng sức khỏe cột sống và hiệu suất làm việc của bạn.",
+    "quickLinksTitle": "Liên kết nhanh",
+    "supportTitle": "Hỗ trợ khách hàng",
+    "warrantyPolicy": "Chính sách bảo hành",
+    "shippingPolicy": "Chính sách vận chuyển",
+    "contactTitle": "Thông tin liên hệ",
+    "address": "12 Đường Đồng Văn Cống, Phường Cát Lái, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "hotline": "1900 6868",
+    "email": "hello@noithatdongsaigon.vn",
+    "hours": "8:00 – 18:00, Thứ Hai – Thứ Bảy",
+    "newsletterTitle": "Nhận tin ưu đãi",
+    "newsletterPlaceholder": "Email của bạn",
+    "newsletterButton": "Đăng ký",
+    "rights": "Bảo lưu mọi quyền."
+  },
+  "Home": {
+    "hero": {
+      "eyebrow": "Ghế công thái học cao cấp",
+      "title": "Ngồi đúng tư thế,\nLàm việc bền sức",
+      "description": "Đông Sài Gòn mang đến dòng ghế công thái học được nghiên cứu theo tiêu chuẩn y sinh, nâng đỡ cột sống tự nhiên và đồng hành cùng hiệu suất làm việc mỗi ngày.",
+      "ctaPrimary": "Nhận tư vấn miễn phí",
+      "ctaSecondary": "Khám phá sản phẩm",
+      "statExperienceValue": "10+",
+      "statExperienceLabel": "Năm kinh nghiệm",
+      "statClientsValue": "5.000+",
+      "statClientsLabel": "Khách hàng doanh nghiệp",
+      "statWarrantyValue": "5 năm",
+      "statWarrantyLabel": "Bảo hành chính hãng"
+    },
+    "benefits": {
+      "eyebrow": "Vì sao chọn ghế công thái học",
+      "title": "Đầu tư cho sức khỏe làm việc lâu dài",
+      "subtitle": "Mỗi chi tiết trên ghế Đông Sài Gòn đều được thiết kế để giảm áp lực lên cột sống và duy trì sự tập trung trong suốt ngày làm việc.",
+      "items": [
+        {
+          "icon": "spine",
+          "title": "Hỗ trợ cột sống chuẩn Y sinh",
+          "description": "Tựa lưng theo đường cong sinh lý S-line, giảm áp lực lên đốt sống thắt lưng khi ngồi lâu."
+        },
+        {
+          "icon": "heartbeat",
+          "title": "Giảm đau mỏi vai gáy",
+          "description": "Hệ thống tựa đầu và tay vịn đa hướng điều chỉnh theo từng vóc dáng, hạn chế căng cơ."
+        },
+        {
+          "icon": "trend-up",
+          "title": "Tăng hiệu suất làm việc",
+          "description": "Ngồi thoải mái giúp duy trì sự tập trung và năng suất trong suốt 8 giờ làm việc."
+        },
+        {
+          "icon": "shield-check",
+          "title": "Bền bỉ theo thời gian",
+          "description": "Khung thép chịu lực và vật liệu cao cấp, bảo hành chính hãng lên đến 5 năm."
+        }
+      ]
+    },
+    "featured": {
+      "eyebrow": "Bộ sưu tập nổi bật",
+      "title": "Dòng ghế được lựa chọn nhiều nhất",
+      "subtitle": "Tuyển chọn từ bộ sưu tập ghế công thái học cao cấp của Đông Sài Gòn, phù hợp mọi không gian làm việc.",
+      "viewAll": "Xem tất cả sản phẩm"
+    },
+    "testimonials": {
+      "eyebrow": "Khách hàng nói gì",
+      "title": "Niềm tin từ hàng nghìn khách hàng",
+      "items": [
+        {
+          "quote": "Từ khi trang bị ghế Đông Sài Gòn cho toàn bộ văn phòng, tình trạng đau lưng của nhân viên giảm rõ rệt. Đội ngũ tư vấn rất tận tâm và chuyên nghiệp.",
+          "name": "Minh Tuấn",
+          "role": "Giám đốc vận hành, Công ty TNHH ABC"
+        },
+        {
+          "quote": "Chất lượng hoàn thiện vượt mong đợi so với tầm giá. Ghế êm, chắc chắn và đặc biệt là ngồi cả ngày vẫn không mỏi lưng.",
+          "name": "Thu Hà",
+          "role": "Trưởng phòng thiết kế, Studio Sáng Tạo"
+        },
+        {
+          "quote": "Dịch vụ giao hàng và lắp đặt nhanh chóng, đúng hẹn. Chính sách bảo hành 5 năm khiến tôi rất an tâm khi đầu tư.",
+          "name": "Quốc Bảo",
+          "role": "Chủ doanh nghiệp, Bảo Long Logistics"
+        }
+      ]
+    },
+    "cta": {
+      "title": "Sẵn sàng nâng cấp không gian làm việc?",
+      "description": "Đội ngũ tư vấn của Đông Sài Gòn sẽ giúp bạn chọn mẫu ghế phù hợp nhất với nhu cầu và ngân sách.",
+      "button": "Liên hệ tư vấn ngay"
+    }
+  },
+  "Products": {
+    "pageEyebrow": "Bộ sưu tập sản phẩm",
+    "pageTitle": "Ghế công thái học Đông Sài Gòn",
+    "pageSubtitle": "Lựa chọn dòng ghế phù hợp với không gian văn phòng, phòng gaming hay góc học tập của bạn.",
+    "filterAll": "Tất cả",
+    "filterOffice": "Văn phòng",
+    "filterExecutive": "Cao cấp",
+    "filterGaming": "Gaming",
+    "filterStudent": "Học sinh",
+    "priceFrom": "Giá từ",
+    "ctaQuote": "Nhận báo giá",
+    "viewDetails": "Xem chi tiết",
+    "emptyState": "Không tìm thấy sản phẩm phù hợp với bộ lọc hiện tại."
+  },
+  "ProductDetail": {
+    "breadcrumb": "Sản phẩm",
+    "specsTitle": "Thông số kỹ thuật",
+    "benefitsTitle": "Lợi ích công thái học",
+    "relatedTitle": "Sản phẩm liên quan",
+    "ctaTitle": "Quan tâm đến sản phẩm này?",
+    "ctaDescription": "Để lại thông tin, chuyên viên tư vấn của Đông Sài Gòn sẽ liên hệ báo giá và hỗ trợ bạn trong 24 giờ.",
+    "ctaButton": "Yêu cầu báo giá",
+    "priceFrom": "Giá từ",
+    "backToProducts": "Quay lại danh sách sản phẩm"
+  },
+  "About": {
+    "heroEyebrow": "Về Đông Sài Gòn",
+    "heroTitle": "Kiến tạo tư thế ngồi chuẩn mực cho người Việt",
+    "heroSubtitle": "Hơn một thập kỷ nghiên cứu và tuyển chọn, Đông Sài Gòn tự hào là địa chỉ tin cậy về ghế công thái học tại Việt Nam.",
+    "storyTitle": "Câu chuyện của chúng tôi",
+    "storyParagraph1": "Đông Sài Gòn được thành lập với sứ mệnh mang giải pháp ngồi làm việc lành mạnh đến gần hơn với người Việt, khi tình trạng đau lưng và mỏi cổ vai gáy do ngồi sai tư thế ngày càng phổ biến.",
+    "storyParagraph2": "Chúng tôi hợp tác với các chuyên gia vật lý trị liệu và đối tác sản xuất uy tín để tuyển chọn từng dòng ghế, đảm bảo cân bằng giữa yếu tố công thái học, độ bền và thẩm mỹ hiện đại.",
+    "storyParagraph3": "Đến nay, hàng nghìn cá nhân và doanh nghiệp đã tin chọn Đông Sài Gòn để trang bị không gian làm việc, từ văn phòng khởi nghiệp đến các tập đoàn lớn.",
+    "valuesTitle": "Giá trị cốt lõi",
+    "values": [
+      {
+        "title": "Sức khỏe là ưu tiên",
+        "description": "Mọi sản phẩm đều được đánh giá dựa trên tiêu chí hỗ trợ cột sống và sức khỏe người dùng."
+      },
+      {
+        "title": "Tư vấn tận tâm",
+        "description": "Đội ngũ chuyên viên đồng hành cùng khách hàng để chọn đúng sản phẩm, đúng nhu cầu."
+      },
+      {
+        "title": "Cam kết chất lượng",
+        "description": "Bảo hành chính hãng minh bạch, hậu mãi chu đáo trong suốt vòng đời sản phẩm."
+      }
+    ],
+    "showroomTitle": "Ghé thăm showroom",
+    "showroomBody": "Trải nghiệm trực tiếp toàn bộ dòng sản phẩm tại showroom của Đông Sài Gòn trước khi quyết định."
+  },
+  "Blog": {
+    "pageEyebrow": "Kiến thức công thái học",
+    "pageTitle": "Cẩm nang ngồi làm việc khoẻ mạnh",
+    "pageSubtitle": "Kiến thức hữu ích về công thái học, tư thế ngồi và cách chọn ghế phù hợp từ đội ngũ Đông Sài Gòn.",
+    "readMore": "Đọc tiếp",
+    "minRead": "phút đọc",
+    "backToBlog": "Quay lại trang kiến thức"
+  },
+  "Contact": {
+    "pageEyebrow": "Liên hệ",
+    "pageTitle": "Kết nối với Đông Sài Gòn",
+    "pageSubtitle": "Để lại thông tin để nhận tư vấn miễn phí, hoặc ghé thăm showroom gần bạn nhất.",
+    "formTitle": "Nhận tư vấn & báo giá",
+    "formName": "Họ và tên",
+    "formNamePlaceholder": "Nguyễn Văn A",
+    "formPhone": "Số điện thoại",
+    "formPhonePlaceholder": "090 xxx xxxx",
+    "formEmail": "Email",
+    "formEmailPlaceholder": "ban@congty.com",
+    "formProduct": "Sản phẩm quan tâm",
+    "formProductPlaceholder": "Chọn sản phẩm (không bắt buộc)",
+    "formProductNone": "Chưa xác định",
+    "formMessage": "Nội dung cần tư vấn",
+    "formMessagePlaceholder": "Cho chúng tôi biết nhu cầu của bạn...",
+    "formSubmit": "Gửi yêu cầu tư vấn",
+    "formSubmitting": "Đang gửi...",
+    "formSuccessTitle": "Đã gửi thành công!",
+    "formSuccessBody": "Cảm ơn bạn đã liên hệ. Chuyên viên tư vấn của Đông Sài Gòn sẽ phản hồi trong vòng 24 giờ.",
+    "formErrorTitle": "Có lỗi xảy ra",
+    "formErrorBody": "Vui lòng thử lại hoặc liên hệ trực tiếp qua hotline bên dưới.",
+    "formErrorRetry": "Thử lại",
+    "formRequired": "Trường bắt buộc",
+    "formInvalidPhone": "Số điện thoại không hợp lệ",
+    "formInvalidEmail": "Email không hợp lệ",
+    "formTooShort": "Vui lòng nhập ít nhất {min} ký tự",
+    "infoTitle": "Thông tin showroom",
+    "mapTitle": "Bản đồ showroom"
+  },
+  "Policies": {
+    "warranty": {
+      "eyebrow": "Chính sách",
+      "title": "Chính sách bảo hành",
+      "intro": "Đông Sài Gòn cam kết bảo hành chính hãng cho toàn bộ sản phẩm, đảm bảo quyền lợi tối đa cho khách hàng.",
+      "sections": [
+        {
+          "title": "Thời gian bảo hành",
+          "body": "Khung ghế và cơ chế thủy lực được bảo hành 60 tháng. Vải bọc, mút đệm và bánh xe được bảo hành 12 tháng kể từ ngày mua hàng."
+        },
+        {
+          "title": "Điều kiện bảo hành",
+          "body": "Sản phẩm còn tem bảo hành, được sử dụng đúng hướng dẫn và không có dấu hiệu tác động ngoại lực gây hư hỏng."
+        },
+        {
+          "title": "Quy trình bảo hành",
+          "body": "Liên hệ hotline hoặc showroom gần nhất, đội ngũ kỹ thuật sẽ kiểm tra và xử lý trong vòng 3–5 ngày làm việc."
+        }
+      ]
+    },
+    "shipping": {
+      "eyebrow": "Chính sách",
+      "title": "Chính sách vận chuyển & lắp đặt",
+      "intro": "Miễn phí vận chuyển và lắp đặt tận nơi trong nội thành đối với đơn hàng từ 1 sản phẩm trở lên.",
+      "sections": [
+        {
+          "title": "Khu vực giao hàng",
+          "body": "Giao hàng toàn quốc. Nội thành TP.HCM và Hà Nội nhận hàng trong 1–2 ngày, các tỉnh thành khác từ 3–5 ngày làm việc."
+        },
+        {
+          "title": "Lắp đặt tận nơi",
+          "body": "Đội ngũ kỹ thuật lắp đặt và hướng dẫn sử dụng miễn phí ngay tại địa chỉ nhận hàng."
+        },
+        {
+          "title": "Đổi trả",
+          "body": "Hỗ trợ đổi trả trong vòng 7 ngày nếu sản phẩm lỗi kỹ thuật từ nhà sản xuất."
+        }
+      ]
+    }
+  },
+  "Common": {
+    "readMore": "Xem thêm",
+    "viewDetails": "Xem chi tiết",
+    "getQuote": "Nhận báo giá",
+    "backToHome": "Về trang chủ",
+    "skipToContent": "Bỏ qua để đến nội dung chính",
+    "notFoundTitle": "Không tìm thấy trang",
+    "notFoundBody": "Trang bạn tìm kiếm không tồn tại hoặc đã được di chuyển.",
+    "notFoundCta": "Về trang chủ"
+  }
+}
