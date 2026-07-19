@@ -3420,7 +3420,7 @@ export function getProductBySlug(slug: string) {
   return products.find((p) => p.slug === slug);
 }
 
-export function getRelatedProducts(slug: string, limit = 3) {
+export function getRelatedProducts(slug: string, limit = 4) {
   const current = getProductBySlug(slug);
   if (!current) return [];
   return products
